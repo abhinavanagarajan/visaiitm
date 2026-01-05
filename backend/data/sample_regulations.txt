@@ -1,0 +1,18 @@
+REGULATION (EU) 2016/679 (GDPR) - SUMMARY FOR COMPLIANCE
+
+Article 5: Principles relating to processing of personal data
+1. Personal data shall be:
+   (a) processed lawfully, fairly and in a transparent manner in relation to the data subject (‘lawfulness, fairness and transparency’);
+   (b) collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes;
+   (c) limited to what is necessary in relation to the purposes for which they are processed (‘data minimization’);
+   (d) accurate and, where necessary, kept up to date;
+   (e) kept in a form which permits identification of data subjects for no longer than is necessary;
+   (f) processed in a manner that ensures appropriate security of the personal data.
+
+Article 17: Right to erasure (‘right to be forgotten’)
+1. The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay...
+
+(PCI DSS) - SAMPLE REQUIREMENT
+Requirement 3: Protect stored cardholder data
+3.4 Render PAN unreadable anywhere it is stored (including on portable digital media, backup media, and in logs).
+3.5 Document and implement procedures to protect keys used to secure stored cardholder data against disclosure and misuse.

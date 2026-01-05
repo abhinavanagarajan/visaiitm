@@ -1,0 +1,22 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+spacy
+requests
+pydantic
+python-multipart
+langchain
+langchain-community
+langchain-openai
+pytest
+httpx
+# Advanced Agentic Stack
+langgraph
+neo4j
+PyGithub
+presidio-analyzer
+presidio-anonymizer
+openai
+# Reporting
+reportlab

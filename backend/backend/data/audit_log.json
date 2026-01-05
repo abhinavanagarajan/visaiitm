@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-01-05T05:36:27.223979",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction unknown"
+  },
+  {
+    "timestamp": "2026-01-05T05:37:02.079187",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction TXN_1767571621960"
+  },
+  {
+    "timestamp": "2026-01-05T05:49:02.060501",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction unknown"
+  },
+  {
+    "timestamp": "2026-01-05T05:49:30.275619",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction TXN_1767572370213"
+  },
+  {
+    "timestamp": "2026-01-05T06:02:25.787801",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction unknown"
+  },
+  {
+    "timestamp": "2026-01-05T06:04:41.448490",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction unknown"
+  },
+  {
+    "timestamp": "2026-01-05T06:05:42.342621",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction unknown"
+  },
+  {
+    "timestamp": "2026-01-05T06:05:44.734154",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction unknown"
+  },
+  {
+    "timestamp": "2026-01-05T08:21:26.009504",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction unknown"
+  },
+  {
+    "timestamp": "2026-01-05T08:22:58.313173",
+    "type": "PII_VIOLATION",
+    "score": 15,
+    "text": "Detected DATE_TIME in transaction TXN_1767581577985"
+  }
+]
